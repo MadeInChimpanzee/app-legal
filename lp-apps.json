@@ -2,10 +2,10 @@
   "memailog": {
     "slug": "memailog",
     "store_name": "めまいログ 耳鳴り・メニエール・気圧の記録",
-    "subtitle": "発作記録はワンタップ・気象病や天気痛の通院メモに",
+    "subtitle": "発作記録・症状記録はワンタップ　通院記録や受診メモにも",
     "apple_id": "6784697218",
     "accent": "#109797",
-    "built": "2026-11-13"
+    "built": "2026-11-30"
   },
   "kansainote": {
     "slug": "kansainote",
@@ -13,7 +13,7 @@
     "subtitle": "リボ・任意整理も 完済日と繰上げ返済を計算",
     "apple_id": "6784672017",
     "accent": "#2F4A8F",
-    "built": "2026-11-13"
+    "built": "2026-11-30"
   },
   "ruitai": {
     "slug": "ruitai",
@@ -141,7 +141,7 @@
     "subtitle": "両面をワイプ・分割で撮影／買い切り広告なし",
     "apple_id": "6788761561",
     "accent": "#19AB8E",
-    "built": "2026-11-13"
+    "built": "2026-11-30"
   },
   "allergykidnote": {
     "slug": "allergykidnote",
@@ -301,7 +301,7 @@
     "subtitle": "もじが読めない子もひとりで遊べるぬりえ",
     "apple_id": "6792228168",
     "accent": "#987A32",
-    "built": "2026-11-18"
+    "built": "2026-11-30"
   },
   "calibrate": {
     "slug": "calibrate",
@@ -401,11 +401,11 @@
   },
   "diceodds": {
     "slug": "diceodds",
-    "store_name": "DiceOdds: RPG Dice Calculator",
-    "subtitle": "Exact odds, advantage, damage",
+    "store_name": "DiceOdds：TRPGダイス確率計算",
+    "subtitle": "有利・不利も期待ダメージも正確に",
     "apple_id": "6794981776",
     "accent": "#6B3AB8",
-    "built": "2026-10-11"
+    "built": "2026-11-30"
   },
   "babycontrast": {
     "slug": "babycontrast",
@@ -501,7 +501,7 @@
     "subtitle": "国語や受験対策に｜苦手を間隔反復・広告なし",
     "apple_id": "6789029421",
     "accent": "#1B2051",
-    "built": "2026-11-13"
+    "built": "2026-11-30"
   },
   "tsuzukerukun": {
     "slug": "tsuzukerukun",
@@ -509,7 +509,7 @@
     "subtitle": "挫折しそうな日に、そっと背中を押す",
     "apple_id": "6789876115",
     "accent": "#895BF0",
-    "built": "2026-11-13"
+    "built": "2026-11-30"
   },
   "taishokuhp": {
     "slug": "taishoku",
@@ -581,7 +581,7 @@
     "subtitle": "貯めて推し活・衝動買いを節約",
     "apple_id": "6785727595",
     "accent": "#DB8821",
-    "built": "2026-11-13"
+    "built": "2026-11-30"
   },
   "unsent": {
     "slug": "unsent",
@@ -597,7 +597,7 @@
     "subtitle": "爪噛みをやめる｜爪の成長を写真で記録",
     "apple_id": "6789411641",
     "accent": "#EE5F50",
-    "built": "2026-11-13"
+    "built": "2026-11-30"
   },
   "hakkonote": {
     "slug": "hakko",
@@ -714,10 +714,10 @@
   "solvetime": {
     "slug": "solvetime",
     "store_name": "SolveTime スピードキューブタイマー",
-    "subtitle": "WCAスクランブルとao5・ao12を記録",
+    "subtitle": "PLL・OLL練習とWCAスクランブル",
     "apple_id": "6794981431",
     "accent": "#00BE4F",
-    "built": "2026-11-21"
+    "built": "2026-11-30"
   },
   "puzzleforge": {
     "slug": "puzzleforge",
@@ -781,7 +781,7 @@
     "subtitle": "チョコと生クリームの配合をケーキから逆算",
     "apple_id": "6795010671",
     "accent": "#552D1B",
-    "built": "2026-11-18"
+    "built": "2026-11-30"
   },
   "kotoba": {
     "slug": "kotoba",
@@ -809,11 +809,11 @@
   },
   "drapecalc": {
     "slug": "drapecalc",
-    "store_name": "DrapeCalc: Curtain Fabric",
-    "subtitle": "Widths, drops & Roman blinds",
+    "store_name": "DrapeCalc カーテン生地の計算",
+    "subtitle": "巾数・裁ち丈・ローマンシェード",
     "apple_id": "6794844569",
     "accent": "#108C8C",
-    "built": "2026-11-11"
+    "built": "2026-11-30"
   },
   "springrate": {
     "slug": "springrate",
