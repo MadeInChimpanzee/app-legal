@@ -313,11 +313,11 @@
   },
   "tubebias": {
     "slug": "tubebias",
-    "store_name": "TubeBias: Amp Bias Calc",
-    "subtitle": "Plate dissipation & OT match",
+    "store_name": "TubeBias 真空管バイアス計算",
+    "subtitle": "プレート損失/インピーダンス整合",
     "apple_id": "6795169914",
     "accent": "#A47229",
-    "built": "2026-11-27"
+    "built": "2026-11-30"
   },
   "ductwheel": {
     "slug": "ductwheel",
