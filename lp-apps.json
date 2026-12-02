@@ -685,7 +685,7 @@
     "subtitle": "悪魔と天使が寄り添う、心の受け皿",
     "apple_id": "6784667006",
     "accent": "#CD6700",
-    "built": "2026-11-13"
+    "built": "2026-12-02"
   },
   "colortouch": {
     "slug": "colortouch",
@@ -833,11 +833,11 @@
   },
   "sewyardage": {
     "slug": "sewyardage",
-    "store_name": "SewYardage: Fabric Calc",
-    "subtitle": "Yardage for garments",
+    "store_name": "SewYardage 洋服の用尺・生地計算",
+    "subtitle": "生地は何m買う？毛並み・柄合わせも",
     "apple_id": "6794844522",
     "accent": "#C5573C",
-    "built": "2026-11-12"
+    "built": "2026-12-02"
   },
   "dicevault": {
     "slug": "dicevault",
