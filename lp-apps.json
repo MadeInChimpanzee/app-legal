@@ -133,15 +133,15 @@
     "subtitle": "こどもの好き嫌いと食事メモ",
     "apple_id": "6791841704",
     "accent": "#ECB48A",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "reacdori": {
     "slug": "reacdori",
-    "store_name": "リアク撮り 前後カメラ同時録画",
-    "subtitle": "両面をワイプ・分割で撮影／買い切り広告なし",
+    "store_name": "前後カメラ同時録画 - リアク撮り",
+    "subtitle": "両面カメラでワイプ・2画面｜景色と自分を1本に",
     "apple_id": "6788761561",
     "accent": "#19AB8E",
-    "built": "2026-11-30"
+    "built": "2026-12-03"
   },
   "allergykidnote": {
     "slug": "allergykidnote",
@@ -173,7 +173,7 @@
     "subtitle": "薪・ペレット・灯油・ガス・電気",
     "apple_id": "6795146108",
     "accent": "#E74A10",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "gakkomikurabe": {
     "slug": "gakkomikurabe",
@@ -194,18 +194,18 @@
   "kinkyaba": {
     "slug": "kinkyaba",
     "store_name": "禁キャバS キャバクラ通いをやめる節約カウンター",
-    "subtitle": "断ち日数を記録して継続、浮いたお金も見える化",
+    "subtitle": "依存症を断ち切る！やめた日数と浮いたお金を記録",
     "apple_id": "6782355964",
     "accent": "#702F1A",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "tsugicare": {
     "slug": "tsugicare",
-    "store_name": "つぎケア 白髪染め・サロンの周期リマインダー",
-    "subtitle": "美容ルーティンの次いつを、適期に通知",
+    "store_name": "つぎケア 白髪染め・美容院の次回リマインダー",
+    "subtitle": "ネイル・脱毛・まつげの次回も3日前に通知",
     "apple_id": "6790053002",
     "accent": "#E35F54",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "kanji4": {
     "slug": "kanji4",
@@ -253,7 +253,7 @@
     "subtitle": "その請求、妥当？交渉と減額を後押し",
     "apple_id": "6782338981",
     "accent": "#E85800",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "labelforge": {
     "slug": "labelforge",
@@ -293,7 +293,7 @@
     "subtitle": "シフトの残業と時給を週ごとに集計",
     "apple_id": "6795364167",
     "accent": "#008D79",
-    "built": "2026-11-27"
+    "built": "2026-12-03"
   },
   "tappydots": {
     "slug": "tappydots",
@@ -449,11 +449,11 @@
   },
   "ietanote": {
     "slug": "ietanote",
-    "store_name": "言えたノート 英会話レッスンの言い間違い復習",
-    "subtitle": "英会話フレーズの言い直しを録音つきで復習",
+    "store_name": "言えたノート 英会話の言い間違い復習・フレーズ帳",
+    "subtitle": "オンライン英会話で言えなかった表現を録音で復習",
     "apple_id": "6790363404",
     "accent": "#068787",
-    "built": "2026-11-24"
+    "built": "2026-12-03"
   },
   "poikigen": {
     "slug": "poikigen",
@@ -466,18 +466,18 @@
   "kinhost": {
     "slug": "kinhost",
     "store_name": "ホストとの距離ノート 出費と家計・節約を記録",
-    "subtitle": "浪費と気持ちをそっと見直すセルフケア",
+    "subtitle": "浪費・気持ちをそっと見直すセルフケア",
     "apple_id": "6782556684",
     "accent": "#915C3C",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "hiraganazukan": {
     "slug": "hiraganazukan",
-    "store_name": "ひらがなずかん：あいうえお なぞり書き練習",
-    "subtitle": "幼児の書き方｜紙に書いて図鑑に集める",
+    "store_name": "ひらがなずかん：子どもの あいうえお なぞり書き練習",
+    "subtitle": "幼児の書き順練習｜紙に書いて図鑑に集める",
     "apple_id": "6789614898",
     "accent": "#814E1B",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "thekanji": {
     "slug": "thekanji",
@@ -489,27 +489,27 @@
   },
   "shotnote": {
     "slug": "shotnote",
-    "store_name": "カットノート 出張撮影のショットリスト",
-    "subtitle": "七五三・お宮参り カメラマンの段取り表",
+    "store_name": "カットノート 出張撮影カメラマンのカット表",
+    "subtitle": "七五三・お宮参りの撮り逃しを防ぐチェック表",
     "apple_id": "6785001910",
     "accent": "#2AA568",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "kotowaza": {
     "slug": "kotowaza",
     "store_name": "ことわざ学習：クイズと暗記カード",
-    "subtitle": "国語や受験対策に｜苦手を間隔反復・広告なし",
+    "subtitle": "苦手は忘れる前に復習｜間隔反復で国語・受験対策に",
     "apple_id": "6789029421",
     "accent": "#1B2051",
-    "built": "2026-11-30"
+    "built": "2026-12-03"
   },
   "tsuzukerukun": {
     "slug": "tsuzukerukun",
-    "store_name": "つづけるくん：習慣化と三日坊主対策アプリ",
+    "store_name": "つづけるくん：三日坊主・挫折防止の習慣化",
     "subtitle": "挫折しそうな日に、そっと背中を押す",
     "apple_id": "6789876115",
     "accent": "#895BF0",
-    "built": "2026-11-30"
+    "built": "2026-12-03"
   },
   "taishokuhp": {
     "slug": "taishoku",
@@ -541,7 +541,7 @@
     "subtitle": "放置すると伸びる。整える身だしなみ習慣",
     "apple_id": "6794354892",
     "accent": "#F59A4C",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "zutsu": {
     "slug": "zutsu",
@@ -557,7 +557,7 @@
     "subtitle": "養育費と面会交流の記録を証拠に残す",
     "apple_id": "6793944452",
     "accent": "#9C3028",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "sukusukusize": {
     "slug": "sukusuku-size",
@@ -589,7 +589,7 @@
     "subtitle": "送れない言葉を、そっとしまう",
     "apple_id": "6783368437",
     "accent": "#741404",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "tsumenobi": {
     "slug": "tsumenobi",
@@ -605,7 +605,7 @@
     "subtitle": "塩麹もキムチも 混ぜる日をお知らせ",
     "apple_id": "6792280250",
     "accent": "#BA643A",
-    "built": "2026-11-24"
+    "built": "2026-12-03"
   },
   "kodomogoroku": {
     "slug": "kodomo-goroku",
@@ -613,7 +613,7 @@
     "subtitle": "言い間違いも名言も、今だけの宝物",
     "apple_id": "6782562338",
     "accent": "#4D0001",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "nanpun": {
     "slug": "nanpun",
@@ -629,7 +629,7 @@
     "subtitle": "食べられた物・水分・嘔吐・日記をやさしく記録",
     "apple_id": "6788953319",
     "accent": "#C56851",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "zairyushift": {
     "slug": "zairyushift",
@@ -637,7 +637,7 @@
     "subtitle": "外国人スタッフの週28時間と期限を管理",
     "apple_id": "6810888234",
     "accent": "#E28C11",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "shikikinmamori": {
     "slug": "shikikinmamori",
@@ -665,11 +665,11 @@
   },
   "kotsutan5": {
     "slug": "kotsutan5",
-    "store_name": "たンゴ 中1英単語 1039語を聞いて覚える反復学習",
-    "subtitle": "52レッスン・クイズ・例文つき・広告なし",
+    "store_name": "中1英単語 1039語 たンゴ 音声つき単語帳",
+    "subtitle": "定期テスト対策に｜例文と発音つき・広告なし",
     "apple_id": "6790432471",
     "accent": "#FF953C",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "fadelog": {
     "slug": "fadelog",
@@ -681,11 +681,11 @@
   },
   "shinsotsutofu": {
     "slug": "shinsotsutofu",
-    "store_name": "新卒豆腐",
-    "subtitle": "悪魔と天使が寄り添う、心の受け皿",
+    "store_name": "新卒豆腐 - 仕事つらい日のメンタルケア",
+    "subtitle": "仕事辞めたい日に、悪魔と天使が寄り添う",
     "apple_id": "6784667006",
     "accent": "#CD6700",
-    "built": "2026-12-02"
+    "built": "2026-12-03"
   },
   "colortouch": {
     "slug": "colortouch",
@@ -705,11 +705,11 @@
   },
   "sushiatlas": {
     "slug": "sushiatlas",
-    "store_name": "Sushi Atlas: Japan Neta Guide",
-    "subtitle": "Names, photos & pronunciation",
+    "store_name": "寿司ネタを英語で｜写真・発音 Sushi Atlas",
+    "subtitle": "外国人に伝わる寿司図鑑 64種の英語名とローマ字",
     "apple_id": "6789874878",
     "accent": "#C15242",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "solvetime": {
     "slug": "solvetime",
@@ -794,10 +794,10 @@
   "eartype": {
     "slug": "eartype",
     "store_name": "EarType ディクテーションでリスニング練習",
-    "subtitle": "英数字と文を聞き取って入力・採点",
+    "subtitle": "英数字と文の聞き取り練習・入力して採点",
     "apple_id": "6790811054",
     "accent": "#00B1AC",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "resincure": {
     "slug": "resincure",
@@ -858,10 +858,10 @@
   "futokonote": {
     "slug": "futokonote",
     "store_name": "ゆっくりノート 起立性調節障害・不登校の記録",
-    "subtitle": "行き渋りの毎日を1タップ。面談で経過を1枚に",
+    "subtitle": "行き渋りを1タップ記録・小児科や面談で経過を1枚に",
     "apple_id": "6830531357",
     "accent": "#2E4B77",
-    "built": "2026-11-24"
+    "built": "2026-12-03"
   },
   "freelancerate": {
     "slug": "freelancerate",
@@ -877,7 +877,7 @@
     "subtitle": "ポケットの中から音と振動で合図",
     "apple_id": "6795364931",
     "accent": "#FF8C2A",
-    "built": "2026-11-18"
+    "built": "2026-12-03"
   },
   "halfy": {
     "slug": "halfy",
@@ -894,5 +894,61 @@
     "apple_id": "6795145697",
     "accent": "#CA9026",
     "built": "2026-11-25"
+  },
+  "bracketbox": {
+    "slug": "bracketbox",
+    "store_name": "BracketBox：トーナメント表・対戦表",
+    "subtitle": "リーグ戦・総当たりの星取表と順位表もオフライン",
+    "apple_id": "6795364003",
+    "accent": "#029F87",
+    "built": "2026-12-03"
+  },
+  "ledpower": {
+    "slug": "ledpower",
+    "store_name": "LED Power: テープライトの電源・電圧降下",
+    "subtitle": "LEDテープの給電と配線・電子工作や間接照明に",
+    "apple_id": "6795010829",
+    "accent": "#00B6C6",
+    "built": "2026-12-03"
+  },
+  "oshimanager": {
+    "slug": "oshikatsu-manager",
+    "store_name": "推し活マネージャー 推しの費用と時間を記録する家計簿",
+    "subtitle": "オタ活もグッズ・遠征をまとめて管理する集計",
+    "apple_id": "6782066111",
+    "accent": "#6A1E5A",
+    "built": "2026-12-03"
+  },
+  "pipefitter": {
+    "slug": "pipefitter",
+    "store_name": "PipeFitter: 配管・オフセット計算",
+    "subtitle": "設備・溶接の斜め寸法・切断長さ・勾配を計算",
+    "apple_id": "6794637690",
+    "accent": "#15437A",
+    "built": "2026-12-03"
+  },
+  "yojilearn": {
+    "slug": "yoji",
+    "store_name": "四字熟語ステップ 意味・クイズ・辞典",
+    "subtitle": "ふりがな付き 小学生〜中学受験の語彙力に",
+    "apple_id": "6782533035",
+    "accent": "#B43D0F",
+    "built": "2026-12-03"
+  },
+  "tsufunote": {
+    "slug": "tsufunote",
+    "store_name": "痛風ノート 尿酸値・プリン体・発作・食事の記録・管理",
+    "subtitle": "お酒・水分・服薬・通院もまとめて再発予防",
+    "apple_id": "6785191857",
+    "accent": "#F99E42",
+    "built": "2026-12-03"
+  },
+  "naninbun": {
+    "slug": "naninbun",
+    "store_name": "レシピ分量電卓｜何人分換算",
+    "subtitle": "2人分を4人分に。倍量も単位も換算",
+    "apple_id": "6782260184",
+    "accent": "#C85835",
+    "built": "2026-12-03"
   }
 }
