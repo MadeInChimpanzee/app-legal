@@ -25,11 +25,11 @@
   },
   "sayable": {
     "slug": "sayable",
-    "store_name": "Sayable 話せない・声が出ない時の意思伝達AAC",
-    "subtitle": "失語症・ALSの筆談ボード 代わりに喋る読み上げ",
+    "store_name": "Sayable 話せない・声が出ない時の意思伝達",
+    "subtitle": "失語症・ALS・リハビリの筆談ボードと読み上げ",
     "apple_id": "6792041501",
     "accent": "#EE9606",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "okeikogessha": {
     "slug": "okeikogessha",
