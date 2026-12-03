@@ -1022,5 +1022,13 @@
     "apple_id": "6794619990",
     "accent": "#A32952",
     "built": "2026-12-03"
+  },
+  "kaigoshiori": {
+    "slug": "kaigo-shiori",
+    "store_name": "介護のしおり 親の介護・介護保険の手続き",
+    "subtitle": "要介護認定から給付金まで、申請期限を管理",
+    "apple_id": "6790302344",
+    "accent": "#134158",
+    "built": "2026-12-03"
   }
 }
