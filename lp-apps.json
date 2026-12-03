@@ -1006,5 +1006,21 @@
     "apple_id": "6795395994",
     "accent": "#B64809",
     "built": "2026-12-03"
+  },
+  "stickersteps": {
+    "slug": "stickersteps",
+    "store_name": "ごほうびシール おてつだい表 知育",
+    "subtitle": "トイトレ・歯みがきが続くシール帳",
+    "apple_id": "6791204287",
+    "accent": "#DE9513",
+    "built": "2026-12-03"
+  },
+  "quiltcalc": {
+    "slug": "quiltcalc",
+    "store_name": "QuiltCalc: パッチワーク・キルトの布計算",
+    "subtitle": "洋裁の裏布・バインディング・キルト綿の必要量",
+    "apple_id": "6794619990",
+    "accent": "#A32952",
+    "built": "2026-12-03"
   }
 }
