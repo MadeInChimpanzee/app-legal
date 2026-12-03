@@ -514,18 +514,18 @@
   "taishokuhp": {
     "slug": "taishoku",
     "store_name": "転職まったなしゲージ",
-    "subtitle": "嫌なことで満タン、転職まったなし",
+    "subtitle": "退職したい日やパワハラを記録・辞めどきを判断",
     "apple_id": "6783833889",
     "accent": "#C0731B",
-    "built": "2026-11-30"
+    "built": "2026-12-03"
   },
   "alphabetzukan": {
     "slug": "alphabetzukan",
     "store_name": "アルファベットずかん 幼児の英語なぞり書き",
-    "subtitle": "ABCの大文字小文字を書く入学準備",
+    "subtitle": "大文字小文字・アルファベット練習・入学準備",
     "apple_id": "6790117543",
     "accent": "#824E1C",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "idphotofit": {
     "slug": "idphotofit",
@@ -561,11 +561,11 @@
   },
   "sukusukusize": {
     "slug": "sukusuku-size",
-    "store_name": "すくすくサイズ｜子ども靴・服の成長記録",
-    "subtitle": "サイズアウト前に買い替え時期を予測通知",
+    "store_name": "すくすくサイズ｜子どもの靴のサイズ・身長記録",
+    "subtitle": "足のサイズと服も記録・サイズアウト前に通知",
     "apple_id": "6789391493",
     "accent": "#D05917",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "mensetsunote": {
     "slug": "mensetsunote",
@@ -578,10 +578,10 @@
   "oshichokin": {
     "slug": "oshichokin",
     "store_name": "推し貯金 ガチャ課金をがまん",
-    "subtitle": "貯めて推し活・衝動買いを節約",
+    "subtitle": "課金管理で推し活貯金・浪費と衝動買いを節約",
     "apple_id": "6785727595",
     "accent": "#DB8821",
-    "built": "2026-11-30"
+    "built": "2026-12-03"
   },
   "unsent": {
     "slug": "unsent",
@@ -618,10 +618,10 @@
   "nanpun": {
     "slug": "nanpun",
     "store_name": "なんぷん？ 摂取カロリー管理とダイエット",
-    "subtitle": "食べた分を運動何分に換算 有酸素で減量",
+    "subtitle": "間食や食べた分を運動何分に換算・有酸素で減量",
     "apple_id": "6791984048",
     "accent": "#B5634F",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "tsuwarilog": {
     "slug": "tsuwarilog",
@@ -642,10 +642,10 @@
   "shikikinmamori": {
     "slug": "shikikinmamori",
     "store_name": "敷金まもり 入居時のキズ写真で退去費用にそなえる",
-    "subtitle": "賃貸の原状回復・撮影ナビと証拠PDFで記録",
+    "subtitle": "賃貸の原状回復・証拠・新居や内見の撮影ナビとPDF",
     "apple_id": "6793978092",
     "accent": "#F69C4F",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "naraigotokakei": {
     "slug": "naraigotokakei",
@@ -697,11 +697,11 @@
   },
   "ochey": {
     "slug": "ochey",
-    "store_name": "Ochey ダーツ チェックアウト練習",
-    "subtitle": "501の上がり練習・ダブル＆早見表",
+    "store_name": "Ochey ダーツ アレンジ・チェックアウト練習",
+    "subtitle": "残り点の上がり方を覚えるドリル・早見表",
     "apple_id": "6790624147",
     "accent": "#21AB5C",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "sushiatlas": {
     "slug": "sushiatlas",
@@ -773,7 +773,7 @@
     "subtitle": "サイクル・内部抵抗・退役判断の記録",
     "apple_id": "6793566288",
     "accent": "#63921C",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "ganacheratio": {
     "slug": "ganacheratio",
@@ -821,7 +821,7 @@
     "subtitle": "ホイールレート/乗り心地周波数",
     "apple_id": "6795146203",
     "accent": "#B27714",
-    "built": "2026-11-13"
+    "built": "2026-12-03"
   },
   "fold": {
     "slug": "fold",
@@ -865,11 +865,11 @@
   },
   "freelancerate": {
     "slug": "freelancerate",
-    "store_name": "逆算レート フリーランス時給・単価・手取り計算",
-    "subtitle": "日給・年収も逆算 経費と税・社保を考慮",
+    "store_name": "逆算レート フリーランスの単価計算・手取り",
+    "subtitle": "業務委託の時給・日給・年収も逆算 税・社保を考慮",
     "apple_id": "6795396068",
     "accent": "#053763",
-    "built": "2026-11-18"
+    "built": "2026-12-03"
   },
   "stridecycle": {
     "slug": "stridecycle",
@@ -957,6 +957,38 @@
     "subtitle": "披露宴・二次会の式次第とカンペをテンプレで",
     "apple_id": "6790261483",
     "accent": "#27A567",
+    "built": "2026-12-03"
+  },
+  "skiedgetuner": {
+    "slug": "skiedgetuner",
+    "store_name": "スキーエッジ角 ビベル計算 SkiEdge",
+    "subtitle": "スキー・スノボのエッジ研ぎ角度を計算",
+    "apple_id": "6795533360",
+    "accent": "#FB6713",
+    "built": "2026-12-03"
+  },
+  "keicho": {
+    "slug": "ikura",
+    "store_name": "慶弔いくら包む 香典・ご祝儀・冠婚葬祭の相場と金額目安",
+    "subtitle": "結婚・葬儀・出産祝い・お見舞いのマナー早見表",
+    "apple_id": "6782268320",
+    "accent": "#6F0809",
+    "built": "2026-12-03"
+  },
+  "hollowgrind": {
+    "slug": "hollowgrind",
+    "store_name": "HollowGrind スケート研磨計算",
+    "subtitle": "刃のホロー深さとバイト角を計算",
+    "apple_id": "6795146746",
+    "accent": "#0DA2DD",
+    "built": "2026-12-03"
+  },
+  "renalcat": {
+    "slug": "renalcat",
+    "store_name": "RenalCat 猫の腎臓病ケア・慢性腎臓病の記録",
+    "subtitle": "血液検査・体重・輸液を1つに 通院PDFも",
+    "apple_id": "6794516292",
+    "accent": "#13726D",
     "built": "2026-12-03"
   }
 }
