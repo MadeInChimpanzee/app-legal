@@ -990,5 +990,13 @@
     "apple_id": "6794516292",
     "accent": "#13726D",
     "built": "2026-12-03"
+  },
+  "dosemate": {
+    "slug": "dosemate",
+    "store_name": "DoseMate 水草肥料の計算機",
+    "subtitle": "水草の施肥・ppmで計算 EI/PPS-Pro/PMDD",
+    "apple_id": "6790429576",
+    "accent": "#089A96",
+    "built": "2026-12-03"
   }
 }
