@@ -885,15 +885,15 @@
     "subtitle": "縦2枚で1枚のレトロ写真・日付焼き込み",
     "apple_id": "6791986922",
     "accent": "#AE6C21",
-    "built": "2026-11-18"
+    "built": "2026-12-03"
   },
   "dicepool": {
     "slug": "dicepool",
-    "store_name": "DicePool ダイス確率計算",
-    "subtitle": "成功数・爆発ダイス・グリッチ",
+    "store_name": "DicePool ダイスプール確率計算",
+    "subtitle": "TRPGの成功率を振る前に計算",
     "apple_id": "6795145697",
     "accent": "#CA9026",
-    "built": "2026-11-25"
+    "built": "2026-12-03"
   },
   "bracketbox": {
     "slug": "bracketbox",
@@ -997,6 +997,14 @@
     "subtitle": "水草の施肥・ppmで計算 EI/PPS-Pro/PMDD",
     "apple_id": "6790429576",
     "accent": "#089A96",
+    "built": "2026-12-03"
+  },
+  "screenprintcalc": {
+    "slug": "screenprintcalc",
+    "store_name": "ScreenPrint Calc シルクスクリーン・見積り",
+    "subtitle": "Tシャツ単価を枚数・版代で計算＋露光テスト",
+    "apple_id": "6795395994",
+    "accent": "#B64809",
     "built": "2026-12-03"
   }
 }
