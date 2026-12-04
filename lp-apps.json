@@ -689,11 +689,11 @@
   },
   "colortouch": {
     "slug": "colortouch",
-    "store_name": "ColorTouch - Color Splash",
-    "subtitle": "Selective Color Photo Editor",
+    "store_name": "ColorTouch カラースプラッシュ・部分カラー",
+    "subtitle": "白黒にして、見せたい所だけ色を残す",
     "apple_id": "6790261775",
     "accent": "#FF6A40",
-    "built": "2026-11-02"
+    "built": "2026-12-04"
   },
   "ochey": {
     "slug": "ochey",
@@ -745,11 +745,11 @@
   },
   "metropulse": {
     "slug": "metropulse",
-    "store_name": "MetroPulse: Metronome",
-    "subtitle": "Tempo, tap tempo & setlists",
+    "store_name": "MetroPulse: メトロノーム",
+    "subtitle": "タップテンポ・拍子・セットリスト",
     "apple_id": "6795364881",
     "accent": "#EE6443",
-    "built": "2026-11-04"
+    "built": "2026-12-04"
   },
   "datecam": {
     "slug": "datecam",
@@ -845,7 +845,7 @@
     "subtitle": "TRPGのダイスを写真で記録・整理",
     "apple_id": "6790056725",
     "accent": "#160E40",
-    "built": "2026-11-13"
+    "built": "2026-12-04"
   },
   "closeout": {
     "slug": "closeout",
@@ -1030,5 +1030,13 @@
     "apple_id": "6790302344",
     "accent": "#134158",
     "built": "2026-12-03"
+  },
+  "chromatimer": {
+    "slug": "chromatimer",
+    "store_name": "ChromaTimer: ビジュアルタイマー",
+    "subtitle": "残り時間が色で見える視覚支援・子どもと集中に",
+    "apple_id": "6794981543",
+    "accent": "#217CE6",
+    "built": "2026-12-04"
   }
 }
