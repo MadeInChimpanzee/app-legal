@@ -1038,5 +1038,29 @@
     "apple_id": "6794981543",
     "accent": "#217CE6",
     "built": "2026-12-04"
+  },
+  "skatehollow": {
+    "slug": "skatehollow",
+    "store_name": "Skate Hollow - スケート研ぎ・ホロー半径",
+    "subtitle": "フィギュアスケート・ホッケーのROH・FBV",
+    "apple_id": "6795049796",
+    "accent": "#0C2E54",
+    "built": "2026-12-04"
+  },
+  "turbosizer": {
+    "slug": "turbosizer",
+    "store_name": "Turbo Sizer: ターボ選定・コンプレッサーマップ",
+    "subtitle": "ブースト圧と吸気量の計算",
+    "apple_id": "6795011311",
+    "accent": "#0AA6EA",
+    "built": "2026-12-04"
+  },
+  "stitchplanner": {
+    "slug": "stitchplanner",
+    "store_name": "Stitch Planner: クロスステッチ・刺しゅう糸",
+    "subtitle": "図案から布サイズ・糸の量・時間の目安",
+    "apple_id": "6795444953",
+    "accent": "#C0532A",
+    "built": "2026-12-04"
   }
 }
