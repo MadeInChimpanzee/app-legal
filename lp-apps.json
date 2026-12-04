@@ -593,11 +593,11 @@
   },
   "tsumenobi": {
     "slug": "tsumenobi",
-    "store_name": "つめのび",
-    "subtitle": "爪噛みをやめる｜爪の成長を写真で記録",
+    "store_name": "つめのび 爪噛み・深爪をやめる",
+    "subtitle": "爪の成長を写真で記録・くせを治す",
     "apple_id": "6789411641",
     "accent": "#EE5F50",
-    "built": "2026-11-30"
+    "built": "2026-12-04"
   },
   "hakkonote": {
     "slug": "hakko",
@@ -837,7 +837,7 @@
     "subtitle": "生地は何m買う？毛並み・柄合わせも",
     "apple_id": "6794844522",
     "accent": "#C5573C",
-    "built": "2026-12-02"
+    "built": "2026-12-04"
   },
   "dicevault": {
     "slug": "dicevault",
@@ -1085,6 +1085,46 @@
     "subtitle": "スプリット・ワット・ペース換算 クロスフィットにも",
     "apple_id": "6795169643",
     "accent": "#B5692A",
+    "built": "2026-12-04"
+  },
+  "kotsutan4": {
+    "slug": "kotsutan4",
+    "store_name": "中2英単語 1348語 たンゴ 英検®4級レベル",
+    "subtitle": "聞いて覚える｜全語に音声と例文・広告なし",
+    "apple_id": "6791858000",
+    "accent": "#FE963C",
+    "built": "2026-12-04"
+  },
+  "kotowaricard": {
+    "slug": "kotowaricard",
+    "store_name": "断り方 例文集｜ことわりカード 言い訳・断り文",
+    "subtitle": "飲み会・誘い・頼みごとを やんわり断る返信文",
+    "apple_id": "6787656710",
+    "accent": "#F7007D",
+    "built": "2026-12-04"
+  },
+  "goshokucheck": {
+    "slug": "goshoku",
+    "store_name": "ペット誤食チェック 犬猫の誤飲・中毒",
+    "subtitle": "チョコ・ぶどうを食べた時の受診の目安",
+    "apple_id": "6783778036",
+    "accent": "#D35B07",
+    "built": "2026-12-04"
+  },
+  "sellnet": {
+    "slug": "sellnet",
+    "store_name": "SellNet: フリマ手数料・利益計算",
+    "subtitle": "メルカリ・ラクマ・eBayの手取り計算",
+    "apple_id": "6795739807",
+    "accent": "#069E78",
+    "built": "2026-12-04"
+  },
+  "mudasub": {
+    "slug": "mudasub",
+    "store_name": "ムダサブ サブスク管理・サブスク解約リンク",
+    "subtitle": "解約忘れを防ぐ更新前の通知・定期購入を節約",
+    "apple_id": "6794856221",
+    "accent": "#3789AB",
     "built": "2026-12-04"
   }
 }
