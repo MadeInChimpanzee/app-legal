@@ -1062,5 +1062,29 @@
     "apple_id": "6795444953",
     "accent": "#C0532A",
     "built": "2026-12-04"
+  },
+  "noodlecalc": {
+    "slug": "noodlecalc",
+    "store_name": "NoodleCalc 製麺・加水率・かん水計算",
+    "subtitle": "ラーメン・中華麺・手打ちのかん水と焼き重曹",
+    "apple_id": "6795145732",
+    "accent": "#BF4125",
+    "built": "2026-12-04"
+  },
+  "soilblend": {
+    "slug": "soilblend",
+    "store_name": "SoilBlend 植え替えの用土ブレンド計算",
+    "subtitle": "鉢の体積から堆肥・パーライトなど材料量を",
+    "apple_id": "6795169899",
+    "accent": "#A75130",
+    "built": "2026-12-04"
+  },
+  "ergpace": {
+    "slug": "ergpace",
+    "store_name": "ErgPace ローイングマシン・エルゴ換算",
+    "subtitle": "スプリット・ワット・ペース換算 クロスフィットにも",
+    "apple_id": "6795169643",
+    "accent": "#B5692A",
+    "built": "2026-12-04"
   }
 }
