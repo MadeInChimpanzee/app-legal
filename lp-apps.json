@@ -481,11 +481,11 @@
   },
   "thekanji": {
     "slug": "thekanji",
-    "store_name": "集金管理 THE幹事｜飲み会の会費集金・受付名簿",
-    "subtitle": "二次会・同窓会の出欠管理と当日精算をこれ1つで",
+    "store_name": "集金管理 THE幹事｜同窓会・飲み会の会費と出欠",
+    "subtitle": "二次会の出欠・会費計算・受付名簿・当日精算まで",
     "apple_id": "6794311678",
     "accent": "#F59E54",
-    "built": "2026-11-13"
+    "built": "2026-12-08"
   },
   "shotnote": {
     "slug": "shotnote",
