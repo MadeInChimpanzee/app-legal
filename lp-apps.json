@@ -9,11 +9,11 @@
   },
   "kansainote": {
     "slug": "kansainote",
-    "store_name": "完済ノート 返済管理・借金返済・奨学金返済・債務整理",
+    "store_name": "完済ノート 借金返済の記録・返済管理・奨学金・債務整理",
     "subtitle": "リボ・任意整理も 完済日と繰上げ返済を計算",
     "apple_id": "6784672017",
     "accent": "#2F4A8F",
-    "built": "2026-12-02"
+    "built": "2026-12-09"
   },
   "ruitai": {
     "slug": "ruitai",
@@ -181,7 +181,7 @@
     "subtitle": "中学受験・高校・大学の志望校選びに",
     "apple_id": "6785503121",
     "accent": "#238F4B",
-    "built": "2026-12-02"
+    "built": "2026-12-09"
   },
   "kanji1": {
     "slug": "kanji1",
@@ -589,7 +589,7 @@
     "subtitle": "送れない言葉を、そっとしまう",
     "apple_id": "6783368437",
     "accent": "#741404",
-    "built": "2026-12-05"
+    "built": "2026-12-09"
   },
   "tsumenobi": {
     "slug": "tsumenobi",
@@ -729,11 +729,11 @@
   },
   "bleedmark": {
     "slug": "bleedmark",
-    "store_name": "BleedMark: Bleed & Crop PDF",
-    "subtitle": "Print Ready Trim Marks",
+    "store_name": "BleedMark: 塗り足し・トンボPDF",
+    "subtitle": "印刷入稿データ作成・裁ち落とし対応",
     "apple_id": "6795739814",
     "accent": "#D2217E",
-    "built": "2026-11-04"
+    "built": "2026-12-09"
   },
   "derdiedrill": {
     "slug": "derdiedrill",
