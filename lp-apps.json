@@ -810,10 +810,10 @@
   "drapecalc": {
     "slug": "drapecalc",
     "store_name": "DrapeCalc カーテン生地の計算",
-    "subtitle": "巾数・裁ち丈・ローマンシェード",
+    "subtitle": "洋裁の巾数・裁ち丈・ローマンシェード",
     "apple_id": "6794844569",
     "accent": "#108C8C",
-    "built": "2026-11-30"
+    "built": "2026-12-12"
   },
   "springrate": {
     "slug": "springrate",
