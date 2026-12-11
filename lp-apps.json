@@ -386,10 +386,10 @@
   "archerygold": {
     "slug": "gold",
     "store_name": "Gold: アーチェリー スコア記録",
-    "subtitle": "点数・着弾プロット・グルーピング",
+    "subtitle": "練習と試合の点数・着弾プロット・グルーピング",
     "apple_id": "6790806161",
     "accent": "#E84A3C",
-    "built": "2026-11-30"
+    "built": "2026-12-12"
   },
   "decimaltarget": {
     "slug": "decimaltarget",
@@ -722,10 +722,10 @@
   "puzzleforge": {
     "slug": "puzzleforge",
     "store_name": "PuzzleForge 数独問題集メーカー",
-    "subtitle": "唯一解のナンプレを印刷用PDFで量産",
+    "subtitle": "唯一解のナンプレを学習プリント・冊子のPDFで",
     "apple_id": "6797230948",
     "accent": "#E8701C",
-    "built": "2026-11-13"
+    "built": "2026-12-12"
   },
   "bleedmark": {
     "slug": "bleedmark",
@@ -849,11 +849,11 @@
   },
   "closeout": {
     "slug": "closeout",
-    "store_name": "納品じまい 案件管理・入金管理・請求の取りこぼし防止",
-    "subtitle": "フリーランスの請求管理と未入金チェック",
+    "store_name": "納品じまい 案件管理・入金管理・売掛金",
+    "subtitle": "フリーランス・業務委託の請求管理と未入金チェック",
     "apple_id": "6797176141",
     "accent": "#CC542C",
-    "built": "2026-11-24"
+    "built": "2026-12-12"
   },
   "futokonote": {
     "slug": "futokonote",
@@ -1134,5 +1134,13 @@
     "apple_id": "6790283741",
     "accent": "#02112C",
     "built": "2026-12-11"
+  },
+  "amishaper": {
+    "slug": "amishaper",
+    "store_name": "あみぐるみ編み目計算 - AmiShaper",
+    "subtitle": "かぎ針の増し目・減らし目を段ごとに計算",
+    "apple_id": "6795010225",
+    "accent": "#C64662",
+    "built": "2026-12-12"
   }
 }
