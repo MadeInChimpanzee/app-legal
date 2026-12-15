@@ -141,7 +141,7 @@
     "subtitle": "両面カメラでワイプ・2画面｜景色と自分を1本に",
     "apple_id": "6788761561",
     "accent": "#19AB8E",
-    "built": "2026-12-03"
+    "built": "2026-12-15"
   },
   "allergykidnote": {
     "slug": "allergykidnote",
@@ -925,7 +925,7 @@
     "subtitle": "設備・溶接の斜め寸法・切断長さ・勾配を計算",
     "apple_id": "6794637690",
     "accent": "#15437A",
-    "built": "2026-12-03"
+    "built": "2026-12-15"
   },
   "yojilearn": {
     "slug": "yoji",
@@ -1142,5 +1142,21 @@
     "apple_id": "6795010225",
     "accent": "#C64662",
     "built": "2026-12-12"
+  },
+  "contrast": {
+    "slug": "contrast",
+    "store_name": "ととのう記録 冷水浴・サウナのととのい Contrast",
+    "subtitle": "サウナ記録 水風呂の温度と時間をメモ",
+    "apple_id": "6791827204",
+    "accent": "#166EF3",
+    "built": "2026-12-15"
+  },
+  "reorderiq": {
+    "slug": "reorderiq",
+    "store_name": "ReorderIQ 発注・安全在庫・発注点の計算",
+    "subtitle": "発注管理にEOQ・適正な発注量と時期がわかる",
+    "apple_id": "6795823014",
+    "accent": "#D69D2F",
+    "built": "2026-12-15"
   }
 }
